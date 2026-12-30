@@ -61,6 +61,7 @@ Reverse 是"预生成 Cookie / 请求身份"的服务，只有页面确实拿不
 
 - **HTTP 200 不是成功判据**，要核对商品身份、标题和页面结构；挑战页也可能返回 200。
 - 不要因为同站其他任务或参考站点用了 Reverse 就沿用。
+- 反爬类型（Akamai、PerimeterX、DataDome、Cloudflare 等）按 [反爬类型识别](references/antibot-identification.md) 取证：至少两类独立信号才下结论；本技能中只有 Akamai 经过真实接入验证，其余为公开特征，需用目标站实测确认。
 - 确定需要后，先在本地证明资源能被"**独立新会话**"消费：把导出的 cookies 连同原 headers、TLS 预设、代理放进全新会话访问真实页面，拿到真实商品页才算资源可用。
 - 在这之后才在 Reverse 里新增站点实现，细节见 [Reverse 接入](references/reverse.md)。
 
@@ -152,6 +153,7 @@ references/
   architecture.md        服务职责、环境隔离、平台入口
   development.md         SPU 与商品发现的开发、发布与验收
   reverse.md             Reverse 资源接入
+  antibot-identification.md  反爬类型识别
   engineering.md         分支、提交、MR、结构化解析规范
   pitfalls.md            实战踩坑速查
   akamai-case.md         Akamai 生产案例（完整保留）
