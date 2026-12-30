@@ -26,6 +26,7 @@ metadata:
 | Cookie 生产、Profile、JS 执行、代理、领取与更新 | [Reverse 接入](references/reverse.md) |
 | 分支、提交、MR、结构化解析 | [工程规范](references/engineering.md)：按本次变更选择部分 |
 | Akamai 生产与 DICK’S 经验 | [完整实例](references/akamai-case.md)，保留实例全部章节；不得把固定队列、容量或请求数推广成通用要求 |
+| 判断站点反爬类型、是否需要 Reverse | [反爬类型识别](references/antibot-identification.md) |
 | 遇到异常、发布前自查 | [实战踩坑速查](references/pitfalls.md) |
 | 安装到其他运行器 | [安装说明](README.md) |
 
