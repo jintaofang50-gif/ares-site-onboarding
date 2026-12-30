@@ -1,0 +1,12 @@
+{
+  "workspace_root": null,
+  "repositories": {"executor": null, "bundles": null, "reverse": null},
+  "branches": {"integration": "develop", "release": "main"},
+  "shared_dependencies": {"profile_hub_base_url": null, "js_executor_base_url": null},
+  "environments": {
+    "test": {"manager_ui": null, "manager_api": null, "consul_ui": null, "consul_api": null, "consul_credential_ref": null, "reverse_ui": null, "reverse_acquire_url": null, "reverse_consul_credential_ref": null, "proxy_consul_credential_ref": null, "redis_isolation": null, "execution_store": null, "parsed_store": null, "kafka_cluster": null, "kafka_topic": null},
+    "live": {"manager_ui": null, "manager_api": null, "consul_ui": null, "consul_api": null, "consul_credential_ref": null, "reverse_ui": null, "reverse_acquire_url": null, "reverse_consul_credential_ref": null, "proxy_consul_credential_ref": null, "redis_isolation": null, "execution_store": null, "parsed_store": null, "kafka_cluster": null, "kafka_topic": null}
+  },
+  "site": {"project_id": null, "reverse_site": null, "needs_reverse": null, "profile_queue": null, "anti_crawler_type": null, "proxy_provider_id": null, "proxy_country": null},
+  "authorization": {"environment": null, "allowed_actions": [], "live_deployment_owner": "user"}
+}

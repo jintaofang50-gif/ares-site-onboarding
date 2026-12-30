@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ares 站点接入"
+  short_description: "指导 Ares 站点开发、Reverse 资源接入以及 TEST/LIVE 发布验收"
+  default_prompt: "使用 $ares-site-onboarding 接入一个站点，先核对环境与授权，再完成 MVP、实现和验收。"
